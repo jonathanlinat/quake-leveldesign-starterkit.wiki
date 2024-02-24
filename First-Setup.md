@@ -35,7 +35,7 @@ Your directory structure should look like this:
 >
 > To set execution permissions recursively from the **QLDSK** directory, execute the following command in your Terminal: `find . -type f -exec sh -c 'file -b "{}" | grep -q "^ELF"' \; -exec chmod +x "{}" \;`.
 
-#### Configure the Quake Game Profile
+#### Configure the Game Profile
 
 1. Open `TrenchBroom`.
 1. In the `Welcome to TrenchBroom` window, click `New map...`.
