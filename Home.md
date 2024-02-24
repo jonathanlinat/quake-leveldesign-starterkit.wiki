@@ -33,27 +33,3 @@ The current version of **QLDSK** includes the following set of applications, too
 
 * **Digit's Developer Textures**, Digit404 [[GameBanana](https://gamebanana.com/mods/6693)]
    - A curated set of simplified, unobtrusive developer textures designed specifically for map developers, simplifying the process of scene blocking by eliminating the need for texture selection. These textures enhance focus on the layout and structural aspects, facilitating a more productive and uninterrupted mapping experience. Especially suitable for beginners.
-
----
-
-## Automated Workflow
-
-This project operates on an automated system, meaning the tools are compiled weekly from their source codes available on GitHub. In contrast, additional resources are securely sourced from legitimate and reputable websites.
-
-| 🏗️ Continuous Building Status | 📦 Continuous Packing Status | 🚀 Continuous Releasing Status |
-| ----------------------------- | ---------------------------- | ------------------------------ |
-| [![Continuous Building](https://github.com/jonathanlinat/quake-leveldesign-starterkit/actions/workflows/continuous-building.yml/badge.svg)](https://github.com/jonathanlinat/quake-leveldesign-starterkit/actions/workflows/continuous-building.yml) | [![Continuous Packing](https://github.com/jonathanlinat/quake-leveldesign-starterkit/actions/workflows/continuous-packing.yml/badge.svg)](https://github.com/jonathanlinat/quake-leveldesign-starterkit/actions/workflows/continuous-packing.yml) | [![Continuous Releasing](https://github.com/jonathanlinat/quake-leveldesign-starterkit/actions/workflows/continuous-releasing.yml/badge.svg)](https://github.com/jonathanlinat/quake-leveldesign-starterkit/actions/workflows/continuous-releasing.yml) |
-
-Two artifacts are released, offering compatibility with the following operating systems:
-
-> [!WARNING]
-> Only 64-bit versions are supported.
-
-- **Microsoft Windows**
-- **Linux** (specifically for Debian-based distributions)
-
----
-
-## Acknowledgments
-
-A heartfelt thank you to **Devin 'shark' Smigle**, from the Discord channel [Quake Mapping](https://discord.gg/dh29D3kqrM), for his outstanding contribution, brilliantly bringing the project's vision to life with his unique creativity in the illustration! 👏
