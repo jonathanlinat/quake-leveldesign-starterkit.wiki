@@ -9,7 +9,7 @@
 
 ## Project Structure
 
-The organization of the starter kit is as follows:
+The organization of the project is as follows:
 
 ```text
 .
