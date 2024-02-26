@@ -7,6 +7,20 @@
 
 ---
 
+## Project Structure
+
+The organization of the starter kit is as follows:
+
+```text
+.
+├── extras/         # Contains third-party resource files
+├── level-compiler/ # Houses the level compiler's binaries
+├── level-editor/   # Stores the level editor's binaries
+└── tools/          # Holds the tool binaries
+```
+
+---
+
 ## Features
 
 The current version of **QLDSK** includes the following set of applications, tools and extras:
@@ -40,17 +54,3 @@ The current version of **QLDSK** includes the following set of applications, too
 
 * **Digit's Developer Textures**, Digit404 [[GameBanana](https://gamebanana.com/mods/6693)]
    - A curated set of simplified, unobtrusive developer textures designed specifically for map developers, simplifying the process of scene blocking by eliminating the need for texture selection. These textures enhance focus on the layout and structural aspects, facilitating a more productive and uninterrupted mapping experience. Especially suitable for beginners.
-
----
-
-## Project Structure
-
-The organization of **QLDSK** is as follows:
-
-```text
-.
-├── extras/         # Contains third-party resource files
-├── level-compiler/ # Houses the level compiler's binaries
-├── level-editor/   # Stores the level editor's binaries
-└── tools/          # Holds the tool binaries
-```
