@@ -3,7 +3,7 @@
 **Quake Level Design Starter Kit**, also known as **QLDSK**, consolidates various tools and resources into one comprehensive package, facilitating the quick and easy creation of **Quake** and **GoldSrc** engine-based maps with just a few clicks.
 
 > [!NOTE]
-> You can directly proceed to [download and install](https://github.com/jonathanlinat/quake-leveldesign-starterkit/wiki/2.-Installation) the project, and then [set it up](https://github.com/jonathanlinat/quake-leveldesign-starterkit/wiki/3.-First-Setup).
+> You can directly proceed to [download and install](https://github.com/jonathanlinat/quake-leveldesign-starterkit/wiki/2.-Installation) the starter kit, and then [set it up](https://github.com/jonathanlinat/quake-leveldesign-starterkit/wiki/3.-First-Setup).
 
 ---
 
