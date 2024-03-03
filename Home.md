@@ -16,7 +16,7 @@ The organization of the project is as follows:
 ├── extras/         # Contains third-party resource files
 ├── level-compiler/ # Houses the level compiler's binaries
 ├── level-editor/   # Stores the level editor's binaries
-└── tools/          # Holds the tool binaries
+└── tools/          # Holds the tools' binaries
 ```
 
 ---
