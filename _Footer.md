@@ -1,1 +1,3 @@
-**Day of Defeat: Set up a server with LinuxGSM** and all its content is [CC0 1.0 Universal licensed](LICENSE).
+**Quake Level Design Starter Kit**, also known as **QLDSK**, and its infrastructure is [CC0 1.0 Universal licensed](https://github.com/jonathanlinat/quake-leveldesign-starterkit/wiki/_Footer/LICENSE).
+
+The licenses of the compiled and released tools vary and are independent of **QLDSK**'s licensing. There is no guarantee that all tools will work perfectly in every scenario, and users should use them at their discretion.
