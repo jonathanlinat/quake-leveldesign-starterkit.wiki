@@ -5,6 +5,10 @@
 > [!NOTE]
 > You can directly proceed to [download and install](https://github.com/jonathanlinat/quake-leveldesign-starterkit/wiki/2.-Installation) the starter kit, and then [set it up](https://github.com/jonathanlinat/quake-leveldesign-starterkit/wiki/3.-First-Setup).
 
+| 💬 Do You Still Need Support? |
+| -- |
+| [![Quake Mapping Discord](https://dcbadge.vercel.app/api/server/dh29D3kqrM?style=plastic)](https://discord.gg/dh29D3kqrM) [![TWHL Discord](https://dcbadge.vercel.app/api/server/BXEjbQYdnC?style=plastic)](https://discord.gg/BXEjbQYdnC) |
+
 ---
 
 ## Project Structure
