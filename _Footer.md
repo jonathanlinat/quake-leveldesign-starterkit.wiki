@@ -1,3 +1,3 @@
-**Quake Level Design Starter Kit**, also known as **QLDSK**, and its infrastructure is [CC0 1.0 Universal licensed](https://github.com/jonathanlinat/quake-leveldesign-starterkit?tab=CC0-1.0-1-ov-file).
+**Quake Level Design Starter Kit** (**QLDSK**) and its infrastructure are licensed under [CC0 1.0 Universal](LICENSE).
 
-The licenses of the compiled and released tools vary and are independent of **QLDSK**'s licensing. There is no guarantee that all tools will work perfectly in every scenario, and users should use them at their discretion.
+Each tool that **QLDSK** compiles and releases has its own license, independent of **QLDSK**'s. Some tools may not work perfectly in every situation, so use them at your own discretion.
